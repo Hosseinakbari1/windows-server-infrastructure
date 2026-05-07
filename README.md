@@ -162,4 +162,4 @@ screenshots/
 **Hossein Akbari** — Systems Engineer  
 Specializing in Windows Server infrastructure, Active Directory, enterprise networking, and virtualization.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+🔗 [LinkedIn](https://www.linkedin.com/in/harry-akbari)
